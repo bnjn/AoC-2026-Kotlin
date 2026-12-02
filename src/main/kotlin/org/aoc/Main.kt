@@ -1,6 +1,6 @@
 package org.aoc
 
-import org.aoc.day.one.CommonIds
+import org.aoc.day.one.ItemIds
 
 fun main() {
     println("Welcome to Advent of Code 2026! (Kotlin Edition)\nPlease enter the day:")
@@ -11,8 +11,14 @@ fun main() {
 
     when (dayNumber to puzzleNumber) {
         1 to 1 -> {
-            val topThreeIds = CommonIds().getCommonIds(3)
-            val answer = CommonIds.multiplyIds(topThreeIds)
+            val topThreeIds = ItemIds().getCommonIds(3)
+            val answer = ItemIds.multiplyIds(topThreeIds)
+            println("The answer is $answer")
+        }
+
+        1 to 2 -> {
+            val bottomThreeIds = ItemIds().getLeastCommonIds(3)
+            val answer = ItemIds.multiplyIds(bottomThreeIds)
             println("The answer is $answer")
         }
 
